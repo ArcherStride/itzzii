@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+PySide6>=6.6
+pyqtgraph>=0.13
+requests>=2.31
+keyring>=24.0

@@ -1,0 +1,89 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / Inno Setup
+build/
+dist/
+*.spec
+Output/
+
+# Laufzeit- und Nutzerdaten (gehoeren NIE ins Repo)
+.smoke_home/
+fehler.log
+settings.json
+ledger.db
+industry.db
+sde_kompakt.db
+# Begleitdateien, die SQLite neben eine offene Datenbank legt (emm1318:
+# `git add -A` im Release-Skript haette sie sonst ins Repo gelegt).
+*.db-shm
+*.db-wal
+*.db-journal
+sde_kompakt.zip
+tokens.json
+
+# Sitzungsunterlagen und Pruefwerkzeug
+OFFENE_PUNKTE*.md
+PROMPT_NAECHSTER_CHAT.md
+START_SITZUNG_*.txt
+PATCHNOTES_OFFEN.txt
+CLAUDE.md
+MEMORY.md
+rotprobe_stand.json
+
+# Release-Dateien (gehoeren ans Release auf Github, nicht ins Repo;
+# die Fassungen je Version liegen in Backup_MotorMarket\)
+RELEASE_*.txt
+PATCHNOTES_*_DISCORD.txt
+README_*.txt
+eve-motor-market-source-*.zip
+mache_source_zip_*.bat
+source_zip_*_bericht.txt
+
+# Ordnerstruktur 18.09.2026: Berichte und Release-Dateien bleiben lokal
+berichte/
+release/
+
+# Sitzungs-Helfer und Archiv (19.09.2026)
+_archiv/
+aufraeumen_*.bat
+aufraeumen_bericht.txt
+backup_*.bat
+backup_*_bericht.txt
+zeige_reprocess.*
+zeige_breite.*
+breite_bericht.txt
+breite_lauf.txt
+reprocess_bericht.txt
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+pruefe_bericht.txt
+logo_neu.zip
+EVE_Motor_Market_Logo.zip
+setze_logo.bat
+LIESMICH_LOGO.txt
+logo_bericht.txt
+veroeffentliche_*.bat
+veroeffentliche_bericht.txt
+ordne_projekt.bat
+transkript_bericht.txt
+transkript_dateien.txt
+
+# Aufgeraeumt fuer 1.1.0 (03.10.2026): persoenliche Sitzungs- und Backup-Helfer
+# gehoeren nicht ins oeffentliche Repo (sie bleiben lokal).
+SKIZZE_FORTSCHRITT.md
+werkzeuge/transkribiere.*
+werkzeuge/sichere_*.bat
+werkzeuge/zippe_*.bat
+werkzeuge/sicherung.bat
+werkzeuge/git_commit_push.bat
+*_bericht.txt
